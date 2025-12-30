@@ -1,0 +1,33 @@
+:root{
+  --bg:#f7f7fb;
+  --card:#fff;
+  --accent:#2563eb;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);color:#111}
+.app{min-height:100vh;display:flex;flex-direction:column}
+.header{background:var(--card);padding:1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;box-shadow:0 1px 4px rgba(0,0,0,0.04)}
+.header h1{margin:0;font-size:1.1rem}
+.header nav a{margin-left:0.75rem;text-decoration:none;color:var(--accent)}
+.container{padding:1rem;max-width:980px;margin:0 auto;width:100%}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 4px rgba(2,6,23,0.06)}
+.task-item{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0;border-bottom:1px solid #f0f0f2}
+.task-item:last-child{border-bottom:0}
+.meta{display:flex;gap:0.5rem;align-items:center}
+.badge{padding:0.2rem 0.5rem;border-radius:6px;font-size:0.75rem}
+.badge.high{background:#fee2e2;color:#b91c1c}
+.badge.medium{background:#fef3c7;color:#92400e}
+.badge.low{background:#ecfdf5;color:#065f46}
+.overdue{color:#b91c1c;font-weight:600}
+.controls button{margin-left:0.5rem}
+form label{display:block;margin:0.5rem 0 0.25rem}
+input,textarea,select{width:100%;padding:0.5rem;border:1px solid #e5e7eb;border-radius:6px}
+.row{display:flex;gap:1rem}
+@media(min-width:720px){.grid{grid-template-columns:2fr 1fr}}
+
+.status-tabs{display:flex;gap:0.5rem;margin-top:6px}
+.status-tabs button{background:transparent;border:1px solid #e6e6e9;padding:6px 10px;border-radius:6px;cursor:pointer}
+.status-tabs button.active{background:var(--accent);color:white;border-color:var(--accent)}
+

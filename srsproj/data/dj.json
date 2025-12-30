@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Finish project proposal",
+      "description": "Draft and submit the project proposal to the team lead.",
+      "deadline": "2026-01-05",
+      "priority": "High",
+      "category": "Work",
+      "status": "Not Started",
+      "createdAt": 1700000000000
+    },
+    {
+      "id": "2",
+      "title": "Grocery shopping",
+      "description": "Buy vegetables, milk, and bread.",
+      "deadline": "2025-12-30",
+      "priority": "Low",
+      "category": "Errands",
+      "status": "In Progress",
+      "createdAt": 1700001000000
+    },
+    {
+      "id": "3",
+      "title": "Read design patterns",
+      "description": "Read chapters 3-5 and take notes.",
+      "deadline": "2026-01-10",
+      "priority": "Medium",
+      "category": "Personal",
+      "status": "Completed",
+      "createdAt": 1699999000000
+    },
+    {
+      "title": "Client Meeting",
+      "description": "Meeting with project clients",
+      "deadline": "2025-12-30",
+      "priority": "High",
+      "category": "Work",
+      "status": "In Progress",
+      "createdAt": 1767004573754,
+      "id": "vKB4-8Y"
+    }
+  ]
+}
